@@ -5,3 +5,7 @@ A standalone static public-record dashboard. No backend, no private archive, no 
 Open index.html in a browser or visit the GitHub Pages site. Search and filter work entirely in the browser. The upstream index is attributed in the dashboard; its CC BY-NC-SA 4.0 data files are not redistributed.
 
 Publication is limited to reviewed summaries and aggregate counts; no automated export from the private workspace. Corrections should reference official sources. The index snapshot is not independently reproducible here.
+
+## Explorer
+
+`explore.html` contains ten profiles selected by distinct matching document IDs from 27 curated public names, eight source-linked networks, and a separate aggregate shared-page network. `index-data.json` contains only allowlisted public-name counts and pair counts; no original records or private contacts. `reviewed-data.json` contains editorial summaries, source links, and individually checked public portrait references. Not an exhaustive archive audit. The portrait sources and licenses are displayed in each profile.

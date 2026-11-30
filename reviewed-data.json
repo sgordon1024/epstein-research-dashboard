@@ -1,0 +1,667 @@
+{
+  "sources": {
+    "doj": [
+      "DOJ • 2019 charging announcement",
+      "https://www.justice.gov/usao-sdny/pr/jeffrey-epstein-charged-manhattan-federal-court-sex-trafficking-minors"
+    ],
+    "max": [
+      "DOJ • Maxwell sentencing, 2022",
+      "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
+    ],
+    "lib": [
+      "DOJ • disclosure library",
+      "https://www.justice.gov/epstein/doj-disclosures"
+    ],
+    "house": [
+      "House Oversight • estate release, Nov 2025",
+      "https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/"
+    ],
+    "abc": [
+      "ABC News • deposition reporting, March 2026",
+      "https://abcnews.com/US/drank-kool-aid-house-oversight-releases-deposition-videos/story?id=131359216"
+    ],
+    "ap": [
+      "Associated Press • Indyke testimony, March 2026",
+      "https://apnews.com/article/08641aacbcbf705b7b7f51862e09f7c2"
+    ],
+    "apollo": [
+      "Apollo • Dechert review summary, 2021",
+      "https://www.apollo.com/wealth/insights-news/pressreleases/2021/01/apollo-global-management-announces-conclusion-and-release-of-independent-review-211549270"
+    ],
+    "mit": [
+      "MIT • independent fact-finding, 2020",
+      "https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110"
+    ],
+    "harvard": [
+      "Harvard • institutional review, 2020",
+      "https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/"
+    ],
+    "mand": [
+      "Reuters • Mandelson dismissal, Sept 2025",
+      "https://www.reuters.com/world/europe/britain-sacks-mandelson-us-ambassador-over-epstein-links-2025-09-11/"
+    ],
+    "summers": [
+      "Reuters • Summers correspondence, Nov 2025",
+      "https://www.investing.com/news/politics-news/larry-summers-says-hes-stepping-back-from-public-commitments-after-epstein-emails-4364064"
+    ],
+    "brunel": [
+      "Reuters • Brunel investigation, Feb 2022",
+      "https://www.investing.com/news/world-news/french-modelling-agent-who-founded-agency-with-epstein-dies-in-custody-2767773"
+    ],
+    "barak": [
+      "Times of Israel • Barak statement, Aug 2019",
+      "https://www.timesofisrael.com/ehud-bark-on-jeffrey-epsteins-death-i-wish-id-never-met-him/"
+    ],
+    "index": [
+      "v6 text-index documentation",
+      "https://github.com/rhowardstone/Epstein-research-data"
+    ],
+    "bank": [
+      "Reuters • Morgan Stanley accounts, Feb 2026",
+      "https://www.reuters.com/sustainability/boards-policy-regulation/morgan-stanley-opened-accounts-epstein-trusts-late-2019-2026-02-18/"
+    ],
+    "crimson": [
+      "Harvard Crimson • email review, Nov 2025",
+      "https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/"
+    ]
+  },
+  "profiles": {
+    "Jeffrey Epstein": {
+      "role": "Financier; convicted sex offender",
+      "items": [
+        [
+          "Criminal record",
+          "He pleaded guilty in Florida in 2008. Federal prosecutors charged him in 2019; he died before trial on those charges.",
+          [
+            "doj",
+            "max"
+          ]
+        ],
+        [
+          "Financial records",
+          "Institutional reviews document donations to Harvard and MIT, and professional tax and estate work for Leon Black.",
+          [
+            "harvard",
+            "mit",
+            "apollo"
+          ]
+        ]
+      ]
+    },
+    "Richard Kahn": {
+      "role": "Accountant and estate co-executor",
+      "items": [
+        [
+          "Professional role",
+          "Public deposition reporting describes his work as Epstein's accountant and financial recordkeeper. He denied knowing about or witnessing abuse.",
+          [
+            "abc",
+            "ap"
+          ]
+        ],
+        [
+          "Financial records",
+          "Reuters reported that he managed Epstein-linked trust accounts at Morgan Stanley; the reported records do not establish wrongdoing by Kahn.",
+          [
+            "bank"
+          ]
+        ]
+      ]
+    },
+    "Ghislaine Maxwell": {
+      "role": "Convicted in federal court",
+      "items": [
+        [
+          "Court outcome",
+          "A jury convicted Maxwell in December 2021 on five counts relating to the exploitation of minors. She received a 20-year sentence in 2022.",
+          [
+            "max"
+          ]
+        ],
+        [
+          "Record scope",
+          "The sentencing announcement documents a criminal conspiracy with Epstein. The index also includes legal and other references.",
+          [
+            "max",
+            "lib"
+          ]
+        ]
+      ]
+    },
+    "Darren Indyke": {
+      "role": "Attorney and estate co-executor",
+      "items": [
+        [
+          "Professional role",
+          "He handled legal matters for Epstein and later became an estate executor. In his March 2026 congressional testimony, he denied knowledge of the abuse.",
+          [
+            "abc",
+            "ap"
+          ]
+        ],
+        [
+          "Civil proceedings",
+          "AP reported that he and Kahn agreed to a civil settlement without admitting wrongdoing. A settlement is not a criminal conviction.",
+          [
+            "ap"
+          ]
+        ]
+      ]
+    },
+    "Leon Black": {
+      "role": "Investor; Apollo co-founder",
+      "items": [
+        [
+          "Professional relationship",
+          "Apollo's commissioned review found Epstein advised Black on taxes, trusts and estate planning. It found no evidence of Black's involvement in Epstein's crimes.",
+          [
+            "apollo"
+          ]
+        ],
+        [
+          "Institutional distinction",
+          "The review stated that Apollo itself did not hire Epstein or receive investments from him into its managed funds.",
+          [
+            "apollo"
+          ]
+        ]
+      ]
+    },
+    "Joi Ito": {
+      "role": "Former MIT Media Lab director",
+      "items": [
+        [
+          "Institutional review",
+          "MIT's investigation found Ito or a faculty member drove post-2008 donations from Epstein. The report documented institutional failures in accepting those gifts.",
+          [
+            "mit"
+          ]
+        ],
+        [
+          "Financial context",
+          "The review identified $850,000 in total Epstein donations to MIT, including $525,000 for the Media Lab after his conviction. These are institutional findings, not a criminal judgment against Ito.",
+          [
+            "mit"
+          ]
+        ]
+      ]
+    },
+    "Peter Mandelson": {
+      "role": "Former UK ambassador to the US",
+      "items": [
+        [
+          "Correspondence",
+          "Reuters reported released emails and letters documenting a continued relationship with Epstein, including advice about challenging his conviction.",
+          [
+            "mand"
+          ]
+        ],
+        [
+          "Public response",
+          "He was dismissed as ambassador in September 2025. He expressed regret over maintaining the association. These historical events are not a determination of any criminal liability.",
+          [
+            "mand"
+          ]
+        ]
+      ]
+    },
+    "Larry Summers": {
+      "role": "Former US Treasury secretary and Harvard president",
+      "items": [
+        [
+          "Correspondence",
+          "Reporting on the House estate release described personal correspondence and philanthropic discussions involving Summers and Epstein.",
+          [
+            "house",
+            "crimson"
+          ]
+        ],
+        [
+          "Public response",
+          "In November 2025 Summers said he would withdraw from public commitments and acknowledged poor judgment in maintaining the association.",
+          [
+            "summers",
+            "crimson"
+          ]
+        ]
+      ]
+    },
+    "Jean-Luc Brunel": {
+      "role": "French modeling agent",
+      "items": [
+        [
+          "Business relationship",
+          "Reuters reported he founded a modeling management business with Epstein.",
+          [
+            "brunel"
+          ]
+        ],
+        [
+          "Legal status",
+          "He was detained in France during an investigation into sexual offenses and died in custody in 2022. He denied wrongdoing connected with Epstein. The investigation did not result in a conviction of Brunel.",
+          [
+            "brunel"
+          ]
+        ]
+      ]
+    },
+    "Ehud Barak": {
+      "role": "Former Israeli prime minister",
+      "items": [
+        [
+          "Reported association",
+          "The Times of Israel reported business dealings and visits to Epstein's homes. Barak acknowledged contact and expressed regret.",
+          [
+            "barak"
+          ]
+        ],
+        [
+          "Public response",
+          "He denied knowledge of Epstein's trafficking activities. The reported association does not establish criminal conduct.",
+          [
+            "barak"
+          ]
+        ]
+      ]
+    }
+  },
+  "portraits": {
+    "Jeffrey Epstein": [
+      "https://upload.wikimedia.org/wikipedia/commons/0/05/Mugshot_of_Jeffrey_Epstein_in_2009.jpg",
+      "Mugshot_of_Jeffrey_Epstein_in_2009.jpg",
+      "Florida public record, public domain",
+      ""
+    ],
+    "Ghislaine Maxwell": [
+      "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ghislaine_Maxwell_MDC_mug_shot.webp",
+      "Ghislaine_Maxwell_MDC_mug_shot.webp",
+      "US DOJ, public domain",
+      ""
+    ],
+    "Joi Ito": [
+      "https://upload.wikimedia.org/wikipedia/commons/7/77/Joichi_Ito_Headshot_2007.jpg",
+      "Joichi_Ito_Headshot_2007.jpg",
+      "Mizuka / Joi Ito, CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ],
+    "Peter Mandelson": [
+      "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lord_Mandelson_official_headshot_1_%2854367603918%29_%28cropped%29.jpg",
+      "Lord_Mandelson_official_headshot_1_(54367603918)_(cropped).jpg",
+      "UKinUSA, CC BY-SA 2.0; existing Commons crop",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ],
+    "Larry Summers": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/99/Lawrence_Summers_Treasury_portrait.jpg",
+      "Lawrence_Summers_Treasury_portrait.jpg",
+      "US Treasury, public domain",
+      ""
+    ],
+    "Ehud Barak": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ehud_Barak_official_portrait_1999.jpg",
+      "Ehud_Barak_official_portrait_1999.jpg",
+      "Government Press Office of Israel, CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ]
+  },
+  "networks": {
+    "People": [
+      [
+        "Jeffrey Epstein",
+        "Ghislaine Maxwell",
+        "Conviction record",
+        "Maxwell's conviction documents the conspiracy.",
+        "max"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Richard Kahn",
+        "Professional role",
+        "Accounting work; Kahn denied knowledge of abuse.",
+        "abc"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Darren Indyke",
+        "Professional role",
+        "Legal work; Indyke denied knowledge of abuse.",
+        "ap"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Leon Black",
+        "Professional services",
+        "Tax and estate planning; review found no evidence of criminal involvement by Black.",
+        "apollo"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Joi Ito",
+        "Institutional review",
+        "MIT review documented fundraising activities.",
+        "mit"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Peter Mandelson",
+        "Correspondence",
+        "Reported released correspondence; association is not a criminal finding.",
+        "mand"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Larry Summers",
+        "Correspondence",
+        "Reported personal correspondence in released estate records.",
+        "summers"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Jean-Luc Brunel",
+        "Business",
+        "Reuters reported a modeling business relationship; Brunel denied wrongdoing.",
+        "brunel"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Ehud Barak",
+        "Reported association",
+        "Business dealings and visits were reported; Barak denied knowledge of abuse.",
+        "barak"
+      ],
+      [
+        "Richard Kahn",
+        "Darren Indyke",
+        "Estate administration",
+        "Reported joint executor roles and civil settlement without admission.",
+        "ap"
+      ]
+    ],
+    "Institutions": [
+      [
+        "DOJ",
+        "SDNY",
+        "Prosecution",
+        "Federal charging announcement.",
+        "doj"
+      ],
+      [
+        "SDNY",
+        "FBI",
+        "Investigation",
+        "Prosecutors credited investigative work.",
+        "doj"
+      ],
+      [
+        "FBI",
+        "NYPD",
+        "Investigation",
+        "Investigative collaboration noted in announcement.",
+        "doj"
+      ],
+      [
+        "Jeffrey Epstein",
+        "MIT",
+        "Donations",
+        "MIT independently reviewed donations and visits.",
+        "mit"
+      ],
+      [
+        "MIT",
+        "MIT Media Lab",
+        "Institutional unit",
+        "Review documented donations to the lab.",
+        "mit"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Harvard",
+        "Donations",
+        "Harvard reviewed historical gifts and campus contacts.",
+        "harvard"
+      ],
+      [
+        "Apollo",
+        "Dechert",
+        "Independent review",
+        "Apollo's committee retained Dechert; Apollo itself did not retain Epstein.",
+        "apollo"
+      ],
+      [
+        "House Oversight",
+        "Epstein estate",
+        "Records release",
+        "Committee released estate records.",
+        "house"
+      ]
+    ],
+    "Finance": [
+      [
+        "Jeffrey Epstein",
+        "MIT",
+        "Donations",
+        "$850,000 total in MIT's review.",
+        "mit"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Harvard",
+        "Donations",
+        "Harvard reported $9.179 million before the 2008 conviction.",
+        "harvard"
+      ],
+      [
+        "MIT",
+        "MIT Media Lab",
+        "Donation allocation",
+        "$525,000 for the lab after the conviction.",
+        "mit"
+      ],
+      [
+        "Leon Black",
+        "Jeffrey Epstein",
+        "Professional fees",
+        "Tax and estate services identified in Dechert review.",
+        "apollo"
+      ],
+      [
+        "Richard Kahn",
+        "Morgan Stanley",
+        "Account administration",
+        "Reported management of trust accounts, not a finding of wrongdoing.",
+        "bank"
+      ],
+      [
+        "Morgan Stanley",
+        "Epstein-linked trusts",
+        "Banking records",
+        "Reuters reported accounts associated with trusts.",
+        "bank"
+      ]
+    ],
+    "Places": [
+      [
+        "Jeffrey Epstein",
+        "New York City",
+        "Charging allegation",
+        "The 2019 indictment alleged conduct in New York.",
+        "doj"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Palm Beach",
+        "Charging allegation",
+        "The indictment alleged conduct in Florida.",
+        "doj"
+      ],
+      [
+        "Jeffrey Epstein",
+        "MIT campus",
+        "Institutional review",
+        "MIT review documented campus visits.",
+        "mit"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Harvard Square",
+        "Institutional review",
+        "Harvard review documented visits to research offices.",
+        "harvard"
+      ],
+      [
+        "Jean-Luc Brunel",
+        "France",
+        "Investigation",
+        "Reuters reported the French investigation and detention.",
+        "brunel"
+      ]
+    ],
+    "Legal": [
+      [
+        "Jeffrey Epstein",
+        "2019 indictment",
+        "Charges",
+        "Federal charges; no trial or conviction on these charges.",
+        "doj"
+      ],
+      [
+        "Ghislaine Maxwell",
+        "2021 verdict",
+        "Conviction",
+        "Federal jury conviction.",
+        "max"
+      ],
+      [
+        "2021 verdict",
+        "2022 sentence",
+        "Court outcome",
+        "Twenty-year sentence.",
+        "max"
+      ],
+      [
+        "SDNY",
+        "2019 indictment",
+        "Prosecution",
+        "Official charging announcement.",
+        "doj"
+      ],
+      [
+        "House Oversight",
+        "Estate release",
+        "Disclosure",
+        "Additional estate records released in November 2025.",
+        "house"
+      ],
+      [
+        "Richard Kahn",
+        "2026 depositions",
+        "Testimony",
+        "Public deposition reporting.",
+        "abc"
+      ],
+      [
+        "Darren Indyke",
+        "2026 depositions",
+        "Testimony",
+        "Public deposition reporting.",
+        "ap"
+      ]
+    ],
+    "Documents": [
+      [
+        "DOJ library",
+        "Disclosure datasets",
+        "Collection",
+        "Official release index.",
+        "lib"
+      ],
+      [
+        "House Oversight",
+        "Estate release",
+        "Collection",
+        "Estate documents released by the committee.",
+        "house"
+      ],
+      [
+        "MIT review",
+        "MIT",
+        "Institutional report",
+        "Fact-finding findings.",
+        "mit"
+      ],
+      [
+        "Harvard review",
+        "Harvard",
+        "Institutional report",
+        "Institutional findings.",
+        "harvard"
+      ],
+      [
+        "Dechert review",
+        "Apollo",
+        "Commissioned report",
+        "Independent review summary.",
+        "apollo"
+      ],
+      [
+        "Maxwell sentencing",
+        "Ghislaine Maxwell",
+        "Court outcome",
+        "Official sentencing announcement.",
+        "max"
+      ]
+    ],
+    "Communications": [
+      [
+        "Jeffrey Epstein",
+        "Larry Summers",
+        "Reported emails",
+        "Reporting on released estate correspondence.",
+        "crimson"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Peter Mandelson",
+        "Reported correspondence",
+        "Letters and emails reported by Reuters.",
+        "mand"
+      ],
+      [
+        "House Oversight",
+        "Estate correspondence",
+        "Disclosure",
+        "Release collection; not a count of direct communications.",
+        "house"
+      ]
+    ],
+    "Travel": [
+      [
+        "Jeffrey Epstein",
+        "MIT campus",
+        "Reviewed visits",
+        "MIT investigation documented campus visits; not flight logs.",
+        "mit"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Harvard Square",
+        "Reviewed visits",
+        "Harvard investigation documented visits; not flight logs.",
+        "harvard"
+      ],
+      [
+        "Jeffrey Epstein",
+        "New York City",
+        "Alleged location",
+        "Location in charging announcement; not proof of a particular trip.",
+        "doj"
+      ],
+      [
+        "Jeffrey Epstein",
+        "Palm Beach",
+        "Alleged location",
+        "Location in charging announcement; not proof of a particular trip.",
+        "doj"
+      ]
+    ]
+  }
+}
