@@ -1,55 +1,55 @@
 {
   "sources": {
     "doj": [
-      "DOJ • 2019 charging announcement",
+      "DOJ \u2022 2019 charging announcement",
       "https://www.justice.gov/usao-sdny/pr/jeffrey-epstein-charged-manhattan-federal-court-sex-trafficking-minors"
     ],
     "max": [
-      "DOJ • Maxwell sentencing, 2022",
+      "DOJ \u2022 Maxwell sentencing, 2022",
       "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
     ],
     "lib": [
-      "DOJ • disclosure library",
+      "DOJ \u2022 disclosure library",
       "https://www.justice.gov/epstein/doj-disclosures"
     ],
     "house": [
-      "House Oversight • estate release, Nov 2025",
+      "House Oversight \u2022 estate release, Nov 2025",
       "https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-estate-documents/"
     ],
     "abc": [
-      "ABC News • deposition reporting, March 2026",
+      "ABC News \u2022 deposition reporting, March 2026",
       "https://abcnews.com/US/drank-kool-aid-house-oversight-releases-deposition-videos/story?id=131359216"
     ],
     "ap": [
-      "Associated Press • Indyke testimony, March 2026",
+      "Associated Press \u2022 Indyke testimony, March 2026",
       "https://apnews.com/article/08641aacbcbf705b7b7f51862e09f7c2"
     ],
     "apollo": [
-      "Apollo • Dechert review summary, 2021",
+      "Apollo \u2022 Dechert review summary, 2021",
       "https://www.apollo.com/wealth/insights-news/pressreleases/2021/01/apollo-global-management-announces-conclusion-and-release-of-independent-review-211549270"
     ],
     "mit": [
-      "MIT • independent fact-finding, 2020",
+      "MIT \u2022 independent fact-finding, 2020",
       "https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110"
     ],
     "harvard": [
-      "Harvard • institutional review, 2020",
+      "Harvard \u2022 institutional review, 2020",
       "https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/"
     ],
     "mand": [
-      "Reuters • Mandelson dismissal, Sept 2025",
+      "Reuters \u2022 Mandelson dismissal, Sept 2025",
       "https://www.reuters.com/world/europe/britain-sacks-mandelson-us-ambassador-over-epstein-links-2025-09-11/"
     ],
     "summers": [
-      "Reuters • Summers correspondence, Nov 2025",
+      "Reuters \u2022 Summers correspondence, Nov 2025",
       "https://www.investing.com/news/politics-news/larry-summers-says-hes-stepping-back-from-public-commitments-after-epstein-emails-4364064"
     ],
     "brunel": [
-      "Reuters • Brunel investigation, Feb 2022",
+      "Reuters \u2022 Brunel investigation, Feb 2022",
       "https://www.investing.com/news/world-news/french-modelling-agent-who-founded-agency-with-epstein-dies-in-custody-2767773"
     ],
     "barak": [
-      "Times of Israel • Barak statement, Aug 2019",
+      "Times of Israel \u2022 Barak statement, Aug 2019",
       "https://www.timesofisrael.com/ehud-bark-on-jeffrey-epsteins-death-i-wish-id-never-met-him/"
     ],
     "index": [
@@ -57,11 +57,11 @@
       "https://github.com/rhowardstone/Epstein-research-data"
     ],
     "bank": [
-      "Reuters • Morgan Stanley accounts, Feb 2026",
+      "Reuters \u2022 Morgan Stanley accounts, Feb 2026",
       "https://www.reuters.com/sustainability/boards-policy-regulation/morgan-stanley-opened-accounts-epstein-trusts-late-2019-2026-02-18/"
     ],
     "crimson": [
-      "Harvard Crimson • email review, Nov 2025",
+      "Harvard Crimson \u2022 email review, Nov 2025",
       "https://www.thecrimson.com/article/2025/11/13/summers-epstein-messages/"
     ]
   },
@@ -663,5 +663,17 @@
         "doj"
       ]
     ]
+  },
+  "contextImages": {
+    "Darren Indyke": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Darren_Indyke_and_Richard_Kahn_Depositions_Double_Image.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Darren_Indyke_and_Richard_Kahn_Depositions_Double_Image.png",
+      "caption": "Congressional deposition stills, March 2026. Darren Indyke (left), Richard Kahn (right). US House Committee on Oversight and Government Reform; public domain. Not an archive photograph."
+    },
+    "Richard Kahn": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Darren_Indyke_and_Richard_Kahn_Depositions_Double_Image.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Darren_Indyke_and_Richard_Kahn_Depositions_Double_Image.png",
+      "caption": "Congressional deposition stills, March 2026. Darren Indyke (left), Richard Kahn (right). US House Committee on Oversight and Government Reform; public domain. Not an archive photograph."
+    }
   }
 }
