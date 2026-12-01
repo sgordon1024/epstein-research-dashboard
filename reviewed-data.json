@@ -95,6 +95,34 @@
     "mandEmails": [
       "The Guardian • released correspondence, Sept 2025",
       "https://www.theguardian.com/politics/2025/sep/10/mandelson-told-epstein-your-friends-love-you-after-2008-charges-emails-show"
+    ],
+    "bioKahn": [
+      "CBS News · Richard Kahn testimony",
+      "https://www.cbsnews.com/news/richard-kahn-jeffrey-epstein-house-oversight-testimony/"
+    ],
+    "bioIto": [
+      "MIT Media Lab · Joi Ito biography",
+      "https://www.media.mit.edu/people/joi/overview/"
+    ],
+    "bioMandelson": [
+      "UK Government · Peter Mandelson biography",
+      "https://www.gov.uk/government/people/peter-mandelson"
+    ],
+    "bioChomsky": [
+      "University of Arizona · Noam Chomsky biography",
+      "https://linguistics.arizona.edu/person/noam-chomsky"
+    ],
+    "bioHoffman": [
+      "MIT Media Lab · Reid Hoffman biography",
+      "https://www-prod.media.mit.edu/people/rhoffman/overview/"
+    ],
+    "reviewDOJ": [
+      "DOJ · Office of Professional Responsibility findings",
+      "https://www.justice.gov/archives/opa/pr/statement-doj-office-professional-responsibility-report-jeffrey-epstein-2006-2008"
+    ],
+    "releaseDOJ": [
+      "DOJ · Transparency Act release, January 2026",
+      "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
     ]
   },
   "profiles": {
@@ -118,6 +146,10 @@
             "apollo"
           ]
         ]
+      ],
+      "bio": "American financier who cultivated connections in business and academia. He pleaded guilty to Florida sex offenses in 2008 and faced separate federal charges in 2019, dying before trial.",
+      "bioSources": [
+        "doj"
       ]
     },
     "Richard Kahn": {
@@ -137,6 +169,10 @@
             "bank"
           ]
         ]
+      ],
+      "bio": "Accountant who managed Epstein’s finances and investments for more than a decade and became a co-executor of his estate after his death.",
+      "bioSources": [
+        "bioKahn"
       ]
     },
     "Ghislaine Maxwell": {
@@ -157,6 +193,10 @@
             "lib"
           ]
         ]
+      ],
+      "bio": "British socialite and longtime associate of Epstein. A federal jury convicted her in 2021 of offenses related to the sexual exploitation of minors.",
+      "bioSources": [
+        "max"
       ]
     },
     "Darren Indyke": {
@@ -177,6 +217,11 @@
             "settlement"
           ]
         ]
+      ],
+      "bio": "Attorney who served as Epstein’s personal lawyer and subsequently became a co-executor of his estate alongside Richard Kahn.",
+      "bioSources": [
+        "ap",
+        "settlement"
       ]
     },
     "Leon Black": {
@@ -196,6 +241,10 @@
             "apollo"
           ]
         ]
+      ],
+      "bio": "American investor and co-founder of Apollo Global Management, an alternative investment firm. A review commissioned by Apollo examined his personal professional dealings with Epstein.",
+      "bioSources": [
+        "apollo"
       ]
     },
     "Joi Ito": {
@@ -215,6 +264,10 @@
             "mit"
           ]
         ]
+      ],
+      "bio": "Technology entrepreneur and venture capitalist. He directed the MIT Media Lab from 2011 to 2019 and previously led Creative Commons.",
+      "bioSources": [
+        "bioIto"
       ]
     },
     "Peter Mandelson": {
@@ -235,6 +288,10 @@
             "mand"
           ]
         ]
+      ],
+      "bio": "British politician and former European trade commissioner who held senior ministerial roles under Tony Blair and Gordon Brown. He served as UK ambassador to the United States in 2025.",
+      "bioSources": [
+        "bioMandelson"
       ]
     },
     "Larry Summers": {
@@ -256,6 +313,11 @@
             "crimson"
           ]
         ]
+      ],
+      "bio": "American economist who served as US Treasury secretary and president of Harvard University. His work spans economic policy and academic research.",
+      "bioSources": [
+        "crimson",
+        "summers"
       ]
     },
     "Jean-Luc Brunel": {
@@ -275,6 +337,10 @@
             "brunel"
           ]
         ]
+      ],
+      "bio": "French modeling agent who established a modeling agency with financial backing from Epstein. He died in French custody in 2022 while under investigation.",
+      "bioSources": [
+        "brunel"
       ]
     },
     "Ehud Barak": {
@@ -294,6 +360,10 @@
             "barak"
           ]
         ]
+      ],
+      "bio": "Israeli military and political figure who served as prime minister of Israel. His post-government activities included business and investment work.",
+      "bioSources": [
+        "barak"
       ]
     },
     "Noam Chomsky": {
@@ -321,6 +391,10 @@
             "chomskyLetters"
           ]
         ]
+      ],
+      "bio": "American linguist, author and public intellectual whose research transformed the study of language. He taught at MIT for decades and later joined the University of Arizona.",
+      "bioSources": [
+        "bioChomsky"
       ]
     },
     "Reid Hoffman": {
@@ -348,6 +422,10 @@
             "hoffmanAbc"
           ]
         ]
+      ],
+      "bio": "American technology entrepreneur and investor who co-founded LinkedIn in 2003 and joined venture capital firm Greylock in 2009.",
+      "bioSources": [
+        "bioHoffman"
       ]
     }
   },
