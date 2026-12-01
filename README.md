@@ -8,7 +8,7 @@ Publication is limited to reviewed summaries and aggregate counts; no automated 
 
 ## Explorer
 
-`explore.html` contains twelve profiles selected by distinct document IDs matching literal full-name phrases among 27 curated public names, eight source-linked networks, and a separate aggregate shared-page network. `index-data.json` contains only allowlisted public-name counts and pair counts; no original records or private contacts. `reviewed-data.json` contains editorial summaries, source links, and individually checked public portrait references. Not an exhaustive archive audit. The portrait sources and licenses are displayed in each profile.
+`explore.html` contains profiles for all 27 curated public names, ordered by distinct document IDs matching literal full-name phrases, eight source-linked networks, and a separate aggregate shared-page network. `index-data.json` contains only allowlisted public-name counts and pair counts; no original records or private contacts. `reviewed-data.json` contains editorial summaries, source links, and individually checked public portrait references. Not an exhaustive archive audit. Portrait sources and licenses are displayed where available; other profiles use initials. Bios are sourced separately from case-specific findings, and index counts do not establish a connection.
 
 ## Timeline and navigation
 

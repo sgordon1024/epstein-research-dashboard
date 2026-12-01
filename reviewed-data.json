@@ -123,6 +123,94 @@
     "releaseDOJ": [
       "DOJ · Transparency Act release, January 2026",
       "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+    ],
+    "bioGates": [
+      "Gates Foundation • Bill Gates",
+      "https://www.gatesfoundation.org/about/leadership/bill-gates"
+    ],
+    "gatesStatement": [
+      "House Oversight • Bill Gates interview, p. 11",
+      "https://oversight.house.gov/wp-content/uploads/2026/06/Bill-Gates-Transcript.pdf#page=11"
+    ],
+    "bioBannon": [
+      "PBS Frontline • Steve Bannon interview",
+      "https://www.pbs.org/wgbh/frontline/interview/steve-bannon/"
+    ],
+    "bioAndrew": [
+      "ABC News • Notice removing Andrew’s royal title",
+      "https://abcnews.com/news/story/king-charles-iiis-brother-andrew-officially-longer-prince-127257759"
+    ],
+    "andrewSettlement": [
+      "Federal court filing • Settlement letter",
+      "https://static.foxnews.com/foxnews.com/content/uploads/2022/02/Prince-Andrew-Giuffre-settlement-pg-2-combined.pdf"
+    ],
+    "bioTrump": [
+      "National Archives • Donald Trump biography",
+      "https://www.trumplibrary.gov/trumps/president-donald-j-trump"
+    ],
+    "bioDershowitz": [
+      "Harvard Law School • Alan Dershowitz",
+      "https://hls.harvard.edu/faculty/alan-m-dershowitz/"
+    ],
+    "bioClinton": [
+      "Archived White House • Bill Clinton",
+      "https://obamawhitehouse.archives.gov/node/570"
+    ],
+    "clintonDeposition": [
+      "House Oversight • Bill Clinton deposition",
+      "https://oversight.house.gov/release/oversight-committee-releases-bill-and-hillary-clinton-deposition-videos/"
+    ],
+    "bioMusk": [
+      "TED • Elon Musk biography and interviews",
+      "https://www.ted.com/speakers/elon_musk"
+    ],
+    "bioDubin": [
+      "Dubin Family Foundation • Glenn Dubin",
+      "https://dubinfamilyfoundation.org/team/glenn-dubin/"
+    ],
+    "bioBoies": [
+      "Boies Schiller Flexner • David Boies",
+      "https://www.bsfllp.com/people/david-boies.html"
+    ],
+    "boiesLitigation": [
+      "Boies Schiller Flexner • Survivor settlements",
+      "https://www.bsfllp.com/news-events/us-district-judge-grants-final-settlement-approval-for-jeffrey-epstein-survivors.html"
+    ],
+    "bioAcosta": [
+      "U.S. Department of Labor • Alexander Acosta",
+      "https://www.dol.gov/sites/dolgov/files/OSEC/official-bio-acosta.pdf"
+    ],
+    "acostaInterview": [
+      "House Oversight • Alexander Acosta interview",
+      "https://oversight.house.gov/release/chairman-comer-statement-on-transcribed-interview-with-alexander-acosta/"
+    ],
+    "bioGoogleFounders": [
+      "Alphabet • Google founders’ letter",
+      "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    ],
+    "bioZuckerberg": [
+      "Meta • Mark Zuckerberg",
+      "https://about.fb.com/news/tag/mark-zuckerberg/"
+    ],
+    "bioWexner": [
+      "Ohio State University • Wexner review",
+      "https://oaa.osu.edu/sites/default/files/documents/Wexner-review-report-11-2026.pdf"
+    ],
+    "wexnerLetter": [
+      "Les Wexner • Letter to his foundation",
+      "https://www.wexnerfoundation.org/letter-from-les/"
+    ],
+    "bioStarr": [
+      "Federal Judicial Center • Kenneth Winston Starr",
+      "https://www.fjc.gov/history/judges/starr-kenneth-winston"
+    ],
+    "starrCounsel": [
+      "DOJ review filed in court • Epstein’s defense team",
+      "https://epstein-docs.github.io/document/293-1/"
+    ],
+    "reiterInterview": [
+      "FBI interview summary • EFTA01249718",
+      "https://tommycarstensen.com/epstein/data/documents/set9/01249/EFTA01249718.html"
     ]
   },
   "profiles": {
@@ -426,6 +514,199 @@
       "bio": "American technology entrepreneur and investor who co-founded LinkedIn in 2003 and joined venture capital firm Greylock in 2009.",
       "bioSources": [
         "bioHoffman"
+      ]
+    },
+    "Bill Gates": {
+      "role": "Microsoft co-founder and philanthropist",
+      "items": [
+        [
+          "First-person account",
+          "Gates acknowledged meeting Epstein while exploring philanthropic fundraising and said doing so was a serious error in judgment. This is Gates’s own account.",
+          [
+            "gatesStatement"
+          ]
+        ]
+      ],
+      "bio": "Co-founded Microsoft and chairs the Gates Foundation, which funds global health and development work.",
+      "bioSources": [
+        "bioGates"
+      ]
+    },
+    "Steve Bannon": {
+      "role": "Media executive and former White House strategist",
+      "items": [],
+      "bio": "Former executive chairman of Breitbart News who served as chief strategist in Donald Trump’s first administration.",
+      "bioSources": [
+        "bioBannon"
+      ]
+    },
+    "Prince Andrew": {
+      "role": "Andrew Mountbatten Windsor, formerly Duke of York",
+      "items": [
+        [
+          "Civil case",
+          "The parties informed a federal judge in February 2022 that they had reached a settlement of the civil lawsuit. The filing does not establish a criminal finding.",
+          [
+            "andrewSettlement"
+          ]
+        ]
+      ],
+      "bio": "A member of the British royal family and younger brother of King Charles III. The index uses the historical search phrase “Prince Andrew.” His entitlement to the title of prince was removed in November 2025.",
+      "bioSources": [
+        "bioAndrew"
+      ]
+    },
+    "Donald Trump": {
+      "role": "45th and 47th U.S. president",
+      "items": [
+        [
+          "Later recollection",
+          "A 2019 FBI interview records the former Palm Beach police chief’s account of a Trump call to local police after the investigation was underway. It does not document Trump reporting Epstein directly to the FBI.",
+          [
+            "reiterInterview"
+          ]
+        ]
+      ],
+      "bio": "Businessman and former television personality who served as the 45th U.S. president and began a second term in January 2025.",
+      "bioSources": [
+        "bioTrump"
+      ]
+    },
+    "Alan Dershowitz": {
+      "role": "Lawyer and Harvard Law professor emeritus",
+      "items": [
+        [
+          "Defense counsel",
+          "The Justice Department review identifies Dershowitz as a lawyer for Epstein during the South Florida investigation.",
+          [
+            "starrCounsel"
+          ]
+        ]
+      ],
+      "bio": "American attorney and legal scholar who taught at Harvard Law School and worked in criminal defense and constitutional law.",
+      "bioSources": [
+        "bioDershowitz"
+      ]
+    },
+    "Bill Clinton": {
+      "role": "42nd U.S. president",
+      "items": [
+        [
+          "Congressional deposition",
+          "House Oversight released video of Clinton’s deposition for its Epstein investigation. His testimony is his account, not an independent finding.",
+          [
+            "clintonDeposition"
+          ]
+        ]
+      ],
+      "bio": "Served as governor of Arkansas before becoming U.S. president in 1993. He served two terms, ending in 2001.",
+      "bioSources": [
+        "bioClinton"
+      ]
+    },
+    "Elon Musk": {
+      "role": "Tesla and SpaceX executive",
+      "items": [],
+      "bio": "An entrepreneur who leads Tesla and founded SpaceX, which develops rockets and spacecraft.",
+      "bioSources": [
+        "bioMusk"
+      ]
+    },
+    "Glenn Dubin": {
+      "role": "Investment manager and philanthropist",
+      "items": [],
+      "bio": "Co-founded Highbridge Capital Management and later founded the investment firm Engineers Gate.",
+      "bioSources": [
+        "bioDubin"
+      ]
+    },
+    "David Boies": {
+      "role": "Trial and appellate lawyer",
+      "items": [
+        [
+          "Counsel for survivors",
+          "His firm identifies him as part of the legal team that represented Epstein survivors in civil litigation against financial institutions.",
+          [
+            "boiesLitigation"
+          ]
+        ]
+      ],
+      "bio": "A founding partner of Boies Schiller Flexner whose work includes commercial, antitrust and constitutional litigation.",
+      "bioSources": [
+        "bioBoies"
+      ]
+    },
+    "Alexander Acosta": {
+      "role": "Former federal prosecutor and labor secretary",
+      "items": [
+        [
+          "Prosecutorial decision",
+          "He led the federal office that entered the 2007 non-prosecution agreement with Epstein. A DOJ review found that he exercised poor judgment in resolving the case that way; it did not find professional misconduct.",
+          [
+            "reviewDOJ",
+            "acostaInterview"
+          ]
+        ]
+      ],
+      "bio": "Served as U.S. Attorney for the Southern District of Florida before becoming U.S. secretary of labor in 2017.",
+      "bioSources": [
+        "bioAcosta"
+      ]
+    },
+    "Larry Page": {
+      "role": "Google co-founder and former Alphabet CEO",
+      "items": [],
+      "bio": "Co-founded Google with Sergey Brin and served as Alphabet’s first CEO before stepping down from the role in 2019.",
+      "bioSources": [
+        "bioGoogleFounders"
+      ]
+    },
+    "Mark Zuckerberg": {
+      "role": "Facebook founder and Meta executive",
+      "items": [],
+      "bio": "Founded Facebook in 2004 and is the founder, chairman and CEO of its parent company, Meta.",
+      "bioSources": [
+        "bioZuckerberg"
+      ]
+    },
+    "Sergey Brin": {
+      "role": "Google co-founder and former Alphabet president",
+      "items": [],
+      "bio": "Co-founded Google with Larry Page and served as Alphabet’s president before stepping down from that role in 2019.",
+      "bioSources": [
+        "bioGoogleFounders"
+      ]
+    },
+    "Les Wexner": {
+      "role": "Retail founder and philanthropist",
+      "items": [
+        [
+          "First-person account",
+          "Wexner said he retained Epstein as a financial adviser and severed ties after learning of the criminal investigation. His letter is his account of that relationship.",
+          [
+            "wexnerLetter"
+          ]
+        ]
+      ],
+      "bio": "Founded The Limited, the retail company that grew into L Brands, and helped establish the Wexner Foundation.",
+      "bioSources": [
+        "bioWexner"
+      ]
+    },
+    "Kenneth Starr": {
+      "role": "Former federal judge and independent counsel",
+      "items": [
+        [
+          "Defense counsel",
+          "The Justice Department review identifies Starr as a member of Epstein’s legal team in the South Florida matter.",
+          [
+            "starrCounsel"
+          ]
+        ]
+      ],
+      "bio": "Served as a federal appeals judge and U.S. solicitor general, and led the Whitewater investigation as independent counsel from 1994 to 1999.",
+      "bioSources": [
+        "bioStarr"
       ]
     }
   },
