@@ -9,3 +9,9 @@ Publication is limited to reviewed summaries and aggregate counts; no automated 
 ## Explorer
 
 `explore.html` contains twelve profiles selected by distinct document IDs matching literal full-name phrases among 27 curated public names, eight source-linked networks, and a separate aggregate shared-page network. `index-data.json` contains only allowlisted public-name counts and pair counts; no original records or private contacts. `reviewed-data.json` contains editorial summaries, source links, and individually checked public portrait references. Not an exhaustive archive audit. The portrait sources and licenses are displayed in each profile.
+
+## Timeline and navigation
+
+The timeline includes a dedicated, source-linked chronology for the claim that Donald Trump first reported Epstein to the FBI. It separates the local investigation, the police referral to federal authorities, and later descriptions of a reported call to local police.
+
+The shared menu collapses to give the main content the full available width. Desktop remembers the choice locally; the phone layout starts with navigation collapsed.
