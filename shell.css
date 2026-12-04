@@ -20,3 +20,22 @@ body main [id]{scroll-margin-top:82px}
   .site-nav-label{grid-column:1/-1}
 }
 @media(max-width:375px){.site-page-name{display:none}}
+
+/* Control surfaces stay at the point of use without reflowing the reader's page. */
+#site-menu[hidden],.site-sidebar[hidden]{display:none}
+@media(max-width:780px){
+  .site-sidebar{position:fixed;z-index:6;inset:64px 0 auto;max-height:calc(100dvh - 64px - env(safe-area-inset-bottom,0px));overscroll-behavior:contain;border-bottom:1px solid var(--line);box-shadow:0 12px 30px #14141420}
+}
+.record-dialog{box-sizing:border-box;width:min(660px,calc(100% - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:0;border:1px solid var(--line);color:var(--ink);background:var(--paper);overscroll-behavior:contain}
+.record-dialog::backdrop{background:#16161685}
+.record-dialog-bar{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px;border-bottom:1px solid var(--line);background:var(--paper)}
+.record-dialog-bar strong{font-size:15px}
+.record-dialog-bar button{min-height:44px;background:transparent;color:var(--ink);border:1px solid var(--line);padding:0 12px;font:inherit}
+.record-dialog-body{padding:4px 16px 16px}
+.record-dialog-body :is(#profile,#event-detail,#detail){margin:0;min-width:0;border:0}
+body:has(.record-dialog[open]){overflow:hidden}
+@media(max-width:560px){
+ .record-dialog{position:fixed;inset:auto 0 0;width:100%;max-width:100%;max-height:85dvh;margin:0;border-radius:14px 14px 0 0}
+ .record-dialog-body{padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
