@@ -712,52 +712,160 @@
   },
   "portraits": {
     "Jeffrey Epstein": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/05/Mugshot_of_Jeffrey_Epstein_in_2009.jpg",
-      "Mugshot_of_Jeffrey_Epstein_in_2009.jpg",
-      "Florida public record, public domain",
+      "assets/portraits/jeffrey-epstein.jpg",
+      "Mugshot of Jeffrey Epstein in 2009.jpg",
+      "Florida Department of Corrections · Public domain",
+      ""
+    ],
+    "Richard Kahn": [
+      "assets/portraits/richard-kahn.jpg",
+      "Darren Indyke and Richard Kahn Depositions Double Image.png",
+      "United States House Committee on Oversight and Government Reform · Public domain",
       ""
     ],
     "Ghislaine Maxwell": [
-      "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ghislaine_Maxwell_MDC_mug_shot.webp",
-      "Ghislaine_Maxwell_MDC_mug_shot.webp",
-      "US DOJ, public domain",
+      "assets/portraits/ghislaine-maxwell.jpg",
+      "Ghislaine Maxwell MDC mug shot.webp",
+      "Federal Bureau of Prisons · Public domain",
       ""
     ],
+    "Darren Indyke": [
+      "assets/portraits/darren-indyke.jpg",
+      "Darren Indyke Deposition Crop.png",
+      "United States House Committee on Oversight and Government Reform · Public domain",
+      ""
+    ],
+    "Leon Black": [
+      "assets/portraits/leon-black.jpg",
+      "Leon D. Black, Apollo Management",
+      "Dow Jones Events · CC BY-ND 2.0",
+      "https://creativecommons.org/licenses/by-nd/2.0/"
+    ],
     "Joi Ito": [
-      "https://upload.wikimedia.org/wikipedia/commons/7/77/Joichi_Ito_Headshot_2007.jpg",
-      "Joichi_Ito_Headshot_2007.jpg",
-      "Mizuka / Joi Ito, CC BY 2.0",
-      "https://creativecommons.org/licenses/by/2.0/"
+      "assets/portraits/joi-ito.jpg",
+      "Joichi Ito Headshot 2007.jpg",
+      "Mizuka, via Joi Ito · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
     ],
     "Peter Mandelson": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lord_Mandelson_official_headshot_1_%2854367603918%29_%28cropped%29.jpg",
-      "Lord_Mandelson_official_headshot_1_(54367603918)_(cropped).jpg",
-      "UKinUSA, CC BY-SA 2.0; existing Commons crop",
-      "https://creativecommons.org/licenses/by-sa/2.0/"
+      "assets/portraits/peter-mandelson.jpg",
+      "Lord Mandelson official headshot 1 (54367603918) (cropped).jpg",
+      "UKinUSA from Washington, D.C., USA · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0"
     ],
     "Larry Summers": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/99/Lawrence_Summers_Treasury_portrait.jpg",
-      "Lawrence_Summers_Treasury_portrait.jpg",
-      "US Treasury, public domain",
+      "assets/portraits/larry-summers.jpg",
+      "Lawrence Summers Treasury portrait.jpg",
+      "United States Department of Treasury · Public domain",
       ""
     ],
     "Ehud Barak": [
-      "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ehud_Barak_official_portrait_1999.jpg",
-      "Ehud_Barak_official_portrait_1999.jpg",
-      "Government Press Office of Israel, CC BY-SA 3.0",
-      "https://creativecommons.org/licenses/by-sa/3.0/"
+      "assets/portraits/ehud-barak.jpg",
+      "Ehud Barak official portrait 1999.jpg",
+      "Yaakov Saar / Israel Government Press Office · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
     ],
     "Noam Chomsky": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/bb/Noam_Chomsky%2C_2004.jpg",
-      "Noam_Chomsky%2C_2004.jpg",
-      "Duncan Rawlinson (CC BY 2.0, displayed cropped)",
-      "https://creativecommons.org/licenses/by/2.0/"
+      "assets/portraits/noam-chomsky.jpg",
+      "Noam Chomsky portrait 2015.jpg",
+      "Augusto Starita / Ministerio de Cultura de la Nación · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0"
     ],
     "Reid Hoffman": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/fa/Reid_Hoffman_%286%29.jpg",
-      "Reid_Hoffman_%286%29.jpg",
-      "Joi (CC BY 2.0, displayed cropped)",
-      "https://creativecommons.org/licenses/by/2.0/"
+      "assets/portraits/reid-hoffman.jpg",
+      "Reid Hoffman (52531208210).jpg",
+      "Village Global · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
+    ],
+    "Bill Gates": [
+      "assets/portraits/bill-gates.jpg",
+      "Bill Gates MSC 2017 (cropped).jpg",
+      "Kuhlmann /MSC · CC BY 3.0 de",
+      "https://creativecommons.org/licenses/by/3.0/de/deed.en"
+    ],
+    "Steve Bannon": [
+      "assets/portraits/steve-bannon.jpg",
+      "Steve Bannon by Gage Skidmore.jpg",
+      "Gage Skidmore · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "Prince Andrew": [
+      "assets/portraits/prince-andrew.jpg",
+      "Prince Andrew, Duke of York (cropped).jpg",
+      "Titanic Belfast · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
+    ],
+    "Donald Trump": [
+      "assets/portraits/donald-trump.jpg",
+      "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+      "Daniel Torok · Public domain",
+      ""
+    ],
+    "Alan Dershowitz": [
+      "assets/portraits/alan-dershowitz.jpg",
+      "Alan Dershowitz in 2024 (cropped).jpg",
+      "news.flcourts.gov · Public domain",
+      ""
+    ],
+    "Bill Clinton": [
+      "assets/portraits/bill-clinton.jpg",
+      "Bill Clinton official.jpg",
+      "USAID, Historical Archive · Public domain",
+      ""
+    ],
+    "Elon Musk": [
+      "assets/portraits/elon-musk.jpg",
+      "Elon Musk, 2018 (cropped).jpg",
+      "Duncan.Hull · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "Glenn Dubin": [
+      "assets/portraits/glenn-dubin.jpg",
+      "GlennDubin.jpg",
+      "Psmckiernan · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "David Boies": [
+      "assets/portraits/david-boies.jpg",
+      "David Boies (48426191166).jpg",
+      "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA · CC BY-SA 2.0",
+      "https://creativecommons.org/licenses/by-sa/2.0"
+    ],
+    "Alexander Acosta": [
+      "assets/portraits/alexander-acosta.jpg",
+      "Alexander Acosta headshot.jpg",
+      "US Department of Labor · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
+    ],
+    "Larry Page": [
+      "assets/portraits/larry-page.jpg",
+      "Larry Page in the European Parliament, 17.06.2009 (cropped).jpg",
+      "Stansfield PL · CC BY-SA 3.0",
+      "https://creativecommons.org/licenses/by-sa/3.0"
+    ],
+    "Mark Zuckerberg": [
+      "assets/portraits/mark-zuckerberg.jpg",
+      "Mark Zuckerberg (2025).jpg",
+      "Jeff Sainlar; Social Producer and Editor, Meta · CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "Sergey Brin": [
+      "assets/portraits/sergey-brin.jpg",
+      "Sergey Brin (50910683).jpg",
+      "JD Lasica from Pleasanton, CA, US · CC BY 2.0",
+      "https://creativecommons.org/licenses/by/2.0"
+    ],
+    "Les Wexner": [
+      "assets/portraits/les-wexner.jpg",
+      "Les Wexner deposition (cropped).png",
+      "Oversight Committee · Public domain",
+      ""
+    ],
+    "Kenneth Starr": [
+      "assets/portraits/kenneth-starr.jpg",
+      "Kenneth W. Starr.jpg",
+      "Work of the U.S. Federal Government · Public domain",
+      ""
     ]
   },
   "networks": {
