@@ -23,3 +23,9 @@ The overview links to the December 2026 timeline and a local source directory. T
 ## Highlights
 
 The curated digest in highlights.html separates findings from open questions. Every entry includes its own supporting links. Its static summaries and source links work without scripts. The filters accept ?show=lead and ?show=finding, and a fragment opens an individual entry. Keep the displayed counts aligned with the entries and check the source pages before publishing. No archive exports or raw evidence are hosted here.
+
+## Connected timeline
+
+The default timeline.html view joins six topics. The earlier chronology remains at #chronology and the claim review at #trump-fbi-claim. Use ?event=cash-review to share a record, ?status=unverified for open questions, or ?trace=waco&event=waco to isolate one event and its immediate neighbors.
+
+Maintain the dated records and their symmetric links in connections-data.js. A link describes how two records compare. It need not imply causation. Use a documented source date for questions and give each at least two sources, an explicit uncertainty and a way to resolve it. Keep derived figures labeled as analysis. Amounts in the Figure 31 comparison are integer cents. Preserve IDs referenced by highlights.html. Update the asset versions when the data or interface changes.
