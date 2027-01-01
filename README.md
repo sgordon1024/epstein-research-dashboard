@@ -19,3 +19,7 @@ The shared menu collapses to give the main content the full available width. Des
 ## Disclosure update · 1 January 2027
 
 The overview links to the December 2026 timeline and a local source directory. The dates distinguish enactment, congressional access, public release, and the deadline to respond in D.D.C. 1:26-cv-04437. The figures on language review reflect a separate case, Phang v. Blanche. The November index snapshot is unchanged.
+
+## Highlights
+
+The curated digest in highlights.html separates findings from open questions. Every entry includes its own supporting links. Its static summaries and source links work without scripts. The filters accept ?show=lead and ?show=finding, and a fragment opens an individual entry. Keep the displayed counts aligned with the entries and check the source pages before publishing. No archive exports or raw evidence are hosted here.
