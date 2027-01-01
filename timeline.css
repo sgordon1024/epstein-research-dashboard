@@ -9,3 +9,6 @@
 .claim-events p{max-width:850px}
 .claim-events a{font-size:14px;font-weight:700}
 @media(max-width:560px){.claim-events li{grid-template-columns:minmax(0,1fr);gap:8px}.claim-date{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}}
+.timeline-filters label,.timeline-filters :is(input,select){min-width:0}
+.timeline-row{overflow-wrap:anywhere}
+@media(min-width:781px) and (max-width:1010px){.timeline-filters{grid-template-columns:1fr 1fr}.timeline-filters label:first-child{grid-column:1/-1}}

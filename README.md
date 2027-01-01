@@ -1,6 +1,6 @@
 # Epstein / Public record
 
-A standalone static public-record dashboard. No backend, no private archive, no raw documents or media. Timeline and evidence map use official DOJ announcements. Index statistics are a dated snapshot of a private local OCR research project and are not findings of guilt or verified individual identities.
+A standalone static public-record dashboard. No backend, no private archive, no raw documents or media. The timeline and evidence map draw on court filings, statutes, votes, official announcements, congressional correspondence and cited reporting. Index statistics are a dated snapshot of a private local OCR research project and are not findings of guilt or verified individual identities.
 
 Open index.html in a browser or visit the GitHub Pages site. Search and filter work entirely in the browser. The upstream index is attributed in the dashboard; its CC BY-NC-SA 4.0 data files are not redistributed.
 
@@ -15,3 +15,7 @@ Publication is limited to reviewed summaries and aggregate counts; no automated 
 The timeline includes a dedicated, source-linked chronology for the claim that Donald Trump first reported Epstein to the FBI. It separates the local investigation, the police referral to federal authorities, and later descriptions of a reported call to local police.
 
 The shared menu collapses to give the main content the full available width. Desktop remembers the choice locally; the phone layout starts with navigation collapsed.
+
+## Disclosure update · 1 January 2027
+
+The overview links to the December 2026 timeline and a local source directory. The dates distinguish enactment, congressional access, public release, and the deadline to respond in D.D.C. 1:26-cv-04437. The figures on language review reflect a separate case, Phang v. Blanche. The November index snapshot is unchanged.
